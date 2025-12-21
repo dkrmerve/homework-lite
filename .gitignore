@@ -1,0 +1,44 @@
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+### Java ###
+*.class
+*.log
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Environment / Secrets ###
+.env
+.env.*
+application-local.yml
+application-docker.yml
+
+### Docker ###
+docker-data/
+mysql_data/
+kafka_data/
+
+### Logs ###
+logs/
+*.log
+
+### Test / Coverage ###
+target/
+coverage/
+*.exec
+
+### Misc ###
+*.swp
+*.swo
+*.tmp
