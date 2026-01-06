@@ -8,7 +8,7 @@ It demonstrates core backend engineering skills including REST API design, relat
 ## ✨ Tech Stack
 
 - **Java 11**
-- **Spring Boot 2.7.x**
+- **Spring Boot 2.7.18**
 - Spring Web, Spring Data JPA
 - **MySQL 8**
 - **Hibernate / JPA**
